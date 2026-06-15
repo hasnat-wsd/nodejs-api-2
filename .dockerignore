@@ -1,0 +1,10 @@
+node_modules
+coverage
+.git
+.github
+.env
+*.log
+Dockerfile
+.dockerignore
+README.md
+test

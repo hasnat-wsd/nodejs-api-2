@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: "nodejs-api-2"
+  annotations:
+    github.com/project-slug: hasnat-wsd/nodejs-api-2
+spec:
+  type: service
+  owner: "group:default/hasnat-wsd"
+  lifecycle: experimental
